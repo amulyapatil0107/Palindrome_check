@@ -1,8 +1,8 @@
 # PALINDROME CHECK
-word = input("enter :")
-rev = [::-1]
-if word = rev:
-    print("the word entered by you is a palindrome.")
+word = input("Enter :")
+rev = word[::-1]
+if word == rev:
+    print("The word entered by you is a Palindrome.")
 else:
-    print("it is not a palindrome.")
+    print("It is not a Palindrome.")
 
